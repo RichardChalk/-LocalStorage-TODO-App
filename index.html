@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Grundinställningar som hjälper webbläsaren att läsa och anpassa sidan. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Storage To Do App</title>
+
+  <!-- Här kopplar vi in CSS-filen som bestämmer hur appen ser ut. -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- main-elementet innehåller hela appen och centreras med CSS. -->
+  <main class="app">
+    <h1>To Do List</h1>
+
+    <!-- Det här formuläret används för att skapa en ny to do. -->
+    <form id="todo-form" class="todo-form">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="Add a new task"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- JavaScript lägger in varje to do i den här listan. -->
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <!-- Det här meddelandet visas bara när listan inte har några to dos. -->
+    <p id="empty-message" class="empty-message">No tasks yet. Add one above.</p>
+  </main>
+
+  <!-- Här kopplar vi in JavaScript-filen som gör appen interaktiv. -->
+  <script src="app.js"></script>
+</body>
+</html>
